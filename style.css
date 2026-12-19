@@ -1,0 +1,196 @@
+/* Universal Selector */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body */
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #e0e7ff,
+        #f5f3ff,
+        #e0f2fe
+    );
+
+    min-height: 100vh;
+    text-align: center;
+}
+
+
+/* Heading */
+
+h1 {
+    background-color: #172554;
+
+    color: white;
+
+    height: 75px;
+
+    line-height: 75px;
+
+    font-size: 30px;
+
+    letter-spacing: 1px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Choices Container */
+
+.choices {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 50px;
+
+    margin-top: 75px;
+}
+
+
+/* Individual Choice */
+
+.choice {
+    width: 155px;
+    height: 155px;
+
+    border-radius: 50%;
+
+    overflow: hidden;
+
+    cursor: pointer;
+
+    border: 5px solid transparent;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Images */
+
+.choice img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    display: block;
+}
+
+
+/* Hover Effect */
+
+.choice:hover {
+    transform: scale(1.12);
+
+    border: 5px solid #6366f1;
+
+    box-shadow: 0 8px 25px rgba(79, 70, 229, 0.3);
+}
+
+
+/* Score Board */
+
+.score-board {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 100px;
+
+    margin-top: 55px;
+}
+
+
+/* Score */
+
+.score p:first-child {
+    font-size: 45px;
+
+    font-weight: bold;
+
+    color: #172554;
+}
+
+
+.score p:last-child {
+    font-size: 20px;
+
+    font-weight: 600;
+
+    color: #475569;
+
+    margin-top: 5px;
+}
+
+
+/* Message Box */
+
+.msg {
+    margin-top: 40px;
+}
+
+
+#result-message {
+    display: inline-block;
+
+    background-color: #172554;
+
+    color: white;
+
+    padding: 15px 35px;
+
+    border-radius: 12px;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 22px;
+        height: 65px;
+        line-height: 65px;
+    }
+
+    .choices {
+        gap: 15px;
+        margin-top: 60px;
+    }
+
+    .choice {
+        width: 100px;
+        height: 100px;
+    }
+
+    .score-board {
+        gap: 60px;
+        margin-top: 45px;
+    }
+
+    #result-message {
+        font-size: 16px;
+    }
+
+}
